@@ -33,11 +33,11 @@ class Bolo:
     # funcao que não usa self nem cls, só coloca o R$ no valor
     @staticmethod
     def formatar(valor):
-        return f"R$ {valor:.2f}"
+        return f"R$ {valor}"
 
     # funcao para descrever o bolo, o self é o proprio bolo que chamou
     def descrever(self):
-        return f"bolo de {self.sabor} - {Bolo.formatar(self.preco)} - {self.quantidade} un."
+        return f"bolo de {self.sabor}, {Bolo.formatar(self.preco)}, tem {self.quantidade}"
 
 
 # classe filha, herança, aproveita tudo do Bolo
