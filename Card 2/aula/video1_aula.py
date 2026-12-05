@@ -8,9 +8,10 @@ else:
     print("Menor de idade")
 
 # Laço de repetição
-for i in range(5):
+for i in range(5): # o range vai do 0 até o 4
     print(i)
 
+# o while repete enquanto a condição for verdadeira, bem simples mesmo
 while idade < 30:
     idade += 1
     print(idade)

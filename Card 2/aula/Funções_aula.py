@@ -14,8 +14,9 @@ saudação1('maria')
 
 nota = [8.8, 3.1, 5.5]
 
+# funcao para criar outra funcao que soma o delta na nota..
 def somar_nota(delta):
-    def somar(nota):
+    def somar(nota): # essa  funcao de dentro lembra o delta mesmo depois que a de fora termina
         return nota + delta
     return somar
 
@@ -24,17 +25,18 @@ print(notas_finais)
 
 numeros = [5, 3, 1, 4, 7]
 
+# a funcao somar foi criaada para somar dois numeros no qual foi usada no reduce
 def somar(a,b):
     return a + b
 
-resultado = reduce(somar, numeros, 0)
+resultado = reduce(somar, numeros, 0) # o reduce vai somando a lista toda até sobrar um valor so
 print(resultado)
 
 
 def saudação1(nome, idade):
     print(f'bom dia, {nome}, voce tem {idade} anos') # mesmo nome da de cima, a ultima substitui a primeira
 
-saudação1('leo', 18) # se chamar só com o nome agora da erro, pois o python não tem sobrecarga
+saudação1('leo', 18) # agora ficou bom, pois se chamar só com o nome agora da erro porque o python não tem sobrecarga
 
 
 def soma_tudo(*numeros): # *args recebe varios valores e chega como tupla

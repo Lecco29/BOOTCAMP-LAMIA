@@ -1,8 +1,8 @@
 #!python3
 
 
-from padaria.bolos import Bolo, BoloConfeitado
-from padaria.relatorios import total, acabando, sabores, vendas, resumo
+from padaria.bolos_pratica import Bolo, BoloConfeitado
+from padaria.relatorios_pratica import total, acabando, sabores, vendas, resumo
 
 # pratica do card 2, um pequeno controle de estoque de uma padaria
 
@@ -23,18 +23,20 @@ def assar(bolo):
 
 
 
-# aqui eu fiz para testar a classe Bolo e BoloConfeitado, e também as funções do módulo relatorios, o deixei para aceitar quando eu coloco o bolo etc 
+# aqui eu fiz para testar a classe Bolo e BoloConfeitado e também as funções do módulo relatorios
 if __name__ == "__main__": 
     estoque = []
     qtd = int(input("quantos bolos quer cadastrar? "))
 
 
+    # para cadastrar cada bolo que o usuario digitar
     for i in range(qtd):
         sabor = input("sabor: ")
         preco = float(input("preço: ")) 
         quantidade = int(input("quantidade: "))
         cobertura = input("cobertura (aperta enter se não tiver): ")
 
+        # se não tiver cobertura vira Bolo e se tiver vira BoloConfeitado
         if cobertura == "":
             estoque.append(Bolo(sabor, preco, quantidade))
         else:
@@ -47,6 +49,7 @@ if __name__ == "__main__":
     estoque[0].preco = -10 
 
 
+    # assa mais só dos bolos que estão acabando
     for b in acabando(estoque):
         assar(b)
 

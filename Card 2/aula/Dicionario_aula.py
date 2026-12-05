@@ -1,3 +1,4 @@
+# o dicionario alunos vai guardar tudo em chave e valor
 aluno = {
     'nome' : 'leo',
     'Idade' : 18,
@@ -5,7 +6,7 @@ aluno = {
     'cidade' : 'santa helena'
 }
 
-print(aluno)
+print(aluno) 
 print(aluno['nome']) # mostrei a chave especifica
 aluno['país'] = 'tupã' #adicionei um chave e elemento no dicionario
 print(aluno)
